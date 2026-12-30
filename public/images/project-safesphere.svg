@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="sg" cx="55%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#9f1239" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#190509"/>
+      <stop offset="100%" stop-color="#070304"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sg)"/>
+  <!-- Radar rings -->
+  <circle cx="640" cy="335" r="70" stroke="#ff2e55" stroke-opacity="0.7" stroke-width="1.8"/>
+  <circle cx="640" cy="335" r="145" stroke="#e11d48" stroke-opacity="0.4" stroke-width="1.4"/>
+  <circle cx="640" cy="335" r="225" stroke="#e11d48" stroke-opacity="0.22" stroke-width="1.2"/>
+  <circle cx="640" cy="335" r="305" stroke="#e11d48" stroke-opacity="0.1" stroke-width="1"/>
+  <!-- Crosshairs -->
+  <line x1="250" y1="335" x2="1030" y2="335" stroke="#e11d48" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="640" y1="20" x2="640" y2="650" stroke="#e11d48" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Risk beacon sweep wedge -->
+  <path d="M640 335 L880 185 A280 280 0 0 1 910 390 Z" fill="#ff2e55" fill-opacity="0.14"/>
+  <!-- Shield core -->
+  <path d="M640 278 L692 298 V344 C692 380 668 403 640 416 C612 403 588 380 588 344 V298 Z" fill="#180509" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2"/>
+  <circle cx="640" cy="340" r="9" fill="#ff2e55"/>
+  <!-- Danger zone beacons -->
+  <circle cx="465" cy="240" r="7" fill="#ff2e55"/>
+  <circle cx="465" cy="240" r="24" stroke="#ff2e55" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="805" cy="435" r="6" fill="#ff4d6d"/>
+  <circle cx="805" cy="435" r="19" stroke="#ff4d6d" stroke-opacity="0.4" stroke-width="1.2"/>
+  <text x="64" y="608" fill="#ffffff" fill-opacity="0.14" font-family="system-ui, sans-serif" font-weight="800" font-size="88" letter-spacing="4">SAFESPHERE</text>
+  <text x="68" y="84" fill="#ff2e55" font-family="monospace" font-size="14" letter-spacing="4">RISK ASSESSMENT // REDIS WORKFLOWS</text>
+</svg>

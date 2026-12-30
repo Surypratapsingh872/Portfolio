@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="mg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#881337" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#170408"/>
+      <stop offset="100%" stop-color="#070304"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#mg)"/>
+  <!-- Diagnostic ring -->
+  <circle cx="600" cy="335" r="185" stroke="#e11d48" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="600" cy="335" r="145" stroke="#ff2e55" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="18 10"/>
+  <!-- Vital pulse waveform -->
+  <path d="M90 335 H390 L440 335 L475 235 L520 445 L565 185 L615 415 L655 295 L695 335 H1110" stroke="#ff2e55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 335 H390 L440 335 L475 235 L520 445 L565 185 L615 415 L655 295 L695 335 H1110" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Minimalist medical cross node -->
+  <rect x="588" y="210" width="24" height="6" rx="3" fill="#fff" fill-opacity="0.5"/>
+  <rect x="597" y="201" width="6" height="24" rx="3" fill="#fff" fill-opacity="0.5"/>
+  <circle cx="565" cy="185" r="6" fill="#fff"/>
+  <circle cx="520" cy="445" r="5" fill="#ff2e55"/>
+  <text x="64" y="608" fill="#ffffff" fill-opacity="0.14" font-family="system-ui, sans-serif" font-weight="800" font-size="88" letter-spacing="4">MEDVISION</text>
+  <text x="68" y="84" fill="#ff2e55" font-family="monospace" font-size="14" letter-spacing="4">AI HEALTHCARE // FASTAPI + SUPABASE</text>
+</svg>

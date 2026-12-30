@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="62%" cy="34%" r="68%">
+      <stop offset="0%" stop-color="#6b0f22" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#22070d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#070304"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff2e55" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#9f1239" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#070304" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bodyShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a090d"/>
+      <stop offset="70%" stop-color="#0c0406"/>
+      <stop offset="100%" stop-color="#050203"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#e11d48" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bgGlow)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <!-- Subtle concentric neural rings -->
+  <circle cx="430" cy="340" r="240" stroke="#e11d48" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 10"/>
+  <circle cx="430" cy="340" r="320" stroke="#9f1239" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Editorial silhouette with crimson rim lighting -->
+  <path d="M 405 180 C 490 180 540 250 535 345 C 530 430 480 485 410 490 C 335 485 288 425 286 340 C 284 248 325 180 405 180 Z" fill="url(#bodyShade)" stroke="url(#rimLight)" stroke-width="2.5"/>
+  <path d="M 110 1000 C 120 770 215 620 355 570 L 465 570 C 605 620 700 770 710 1000 Z" fill="url(#bodyShade)" stroke="url(#rimLight)" stroke-width="2.5"/>
+  <path d="M 352 478 L 468 478 L 478 585 L 342 585 Z" fill="#100407"/>
+  <!-- Minimalist tech collar accent -->
+  <path d="M 325 588 L 410 660 L 495 588" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1.5" fill="none"/>
+  <!-- Subtle glowing nodes -->
+  <circle cx="620" cy="210" r="3" fill="#ff2e55" fill-opacity="0.9"/>
+  <circle cx="190" cy="410" r="2.5" fill="#ff2e55" fill-opacity="0.6"/>
+  <circle cx="655" cy="520" r="2" fill="#e11d48" fill-opacity="0.7"/>
+  <line x1="620" y1="210" x2="532" y2="280" stroke="#e11d48" stroke-opacity="0.22" stroke-width="1"/>
+  <line x1="190" y1="410" x2="290" y2="365" stroke="#e11d48" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Bottom fade -->
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#070304" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#070304" stop-opacity="0.95"/>
+  </linearGradient>
+  <rect y="740" width="800" height="260" fill="url(#fade)"/>
+  <!-- Editorial watermark initials -->
+  <text x="54" y="925" fill="#ffffff" fill-opacity="0.12" font-family="Georgia, serif" font-size="64" letter-spacing="10">SPS</text>
+  <text x="58" y="958" fill="#e11d48" fill-opacity="0.65" font-family="system-ui, sans-serif" font-size="13" letter-spacing="5">UPLOAD PHOTO IN ADMIN</text>
+</svg>
